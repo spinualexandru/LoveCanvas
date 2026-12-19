@@ -4,3 +4,5 @@ allowBuilds:
 overrides:
   # GHSA-xcx6-jx8p-x3h5: @azure/identity (via @vscode/vsce) still pins ^6
   '@azure/msal-node': ^7.1.1
+  'minimatch@<11.0.8': ^11.0.8
+  'semver@<7.8.6': ^7.8.6
